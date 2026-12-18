@@ -1,11 +1,11 @@
-from flask import Flask, request, jsonify,render_template
+from flask import Flask, request, jsonify
 from names import get_data
 
 app = Flask(__name__)
 
 @app.route('/')
 def hello():
-    return render_template("index.html")
+    return "HELLO WORLD!"
 
 @app.route('/api', methods=['GET'])
 def api():
